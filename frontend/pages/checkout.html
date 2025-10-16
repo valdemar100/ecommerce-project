@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Compra - EcoStore</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <h1>EcoStore 🛒</h1>
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="sobre.html">Sobre Nós</a>
+                <a href="contato.html">Contato</a>
+                <a href="perfil.html">Meu Perfil</a>
+            </nav>
+        </div>
+        <p class="header-subtitle">Finalize sua compra com segurança e tranquilidade.</p>
+    </header>
+    <main class="content">
+        <div class="checkout-shell">
+            <h1>Finalizar Compra</h1>
+            <p class="lead">Revise suas informações antes de confirmar o pedido.</p>
+            <div id="resumo-carrinho" class="section-card">
+                <h2>Resumo do Pedido</h2>
+                <div id="itens-resumo">
+                    <!-- Itens serão preenchidos pelo JavaScript -->
+                </div>
+                <div class="totals-summary">
+                    <div class="subtotal-line">
+                        <span>Subtotal:</span>
+                        <span id="subtotal-checkout">R$ 0,00</span>
+                    </div>
+                    <div class="shipping-line">
+                        <span>Frete:</span>
+                        <span id="frete-checkout">R$ 0,00</span>
+                    </div>
+                    <div class="total-line">
+                        <span>Total:</span>
+                        <span id="total-checkout">R$ 0,00</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="selecao-endereco" class="section-card">
+                <h2>Endereço de Entrega</h2>
+                <div class="address-options">
+                    <div class="address-selection">
+                        <h3>Endereços Cadastrados</h3>
+                        <div class="select-wrapper">
+                            <select id="enderecos-select">
+                                <option value="">Carregando endereços...</option>
+                            </select>
+                        </div>
+                        <button id="usar-endereco-btn" class="btn-secondary" disabled>Usar este endereço</button>
+                    </div>
+                    
+                    <div class="address-divider">
+                        <span>ou</span>
+                    </div>
+                    
+                    <div class="address-form">
+                        <h3>Novo Endereço</h3>
+                        <form id="novo-endereco-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="cep-novo">CEP:</label>
+                                    <input type="text" id="cep-novo" placeholder="00000-000" maxlength="9" required>
+                                </div>
+                                <button type="button" id="calcular-frete-btn" class="btn-calculate-shipping">Calcular Frete</button>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="rua-novo">Rua:</label>
+                                    <input type="text" id="rua-novo" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="numero-novo">Número:</label>
+                                    <input type="text" id="numero-novo">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="complemento-novo">Complemento:</label>
+                                    <input type="text" id="complemento-novo">
+                                </div>
+                                <div class="form-group">
+                                    <label for="bairro-novo">Bairro:</label>
+                                    <input type="text" id="bairro-novo" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="cidade-novo">Cidade:</label>
+                                    <input type="text" id="cidade-novo" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="estado-novo">Estado:</label>
+                                    <input type="text" id="estado-novo" required>
+                                </div>
+                            </div>
+                            <button type="button" id="salvar-endereco-btn" class="btn-secondary btn-save-address">Salvar e usar este endereço</button>
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- Resultado do Frete -->
+                <div id="frete-resultado" class="shipping-result hidden">
+                    <h3>Informações de Entrega</h3>
+                    <div class="shipping-info">
+                        <span id="frete-valor">R$ 0,00</span>
+                        <span id="frete-prazo">Prazo de entrega</span>
+                    </div>
+                    <div id="frete-gratis-message" class="free-shipping hidden">
+                        🎉 Frete grátis para pedidos acima de R$ 150,00!
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section-card payment-methods">
+                <h2>Forma de Pagamento</h2>
+                <div class="select-wrapper payment-select-wrapper">
+                    <select id="metodo-pagamento-select" aria-label="Selecione a forma de pagamento">
+                        <option value="">Selecione uma forma de pagamento</option>
+                        <option value="Cartão">Cartão de Crédito</option>
+                        <option value="PIX">PIX</option>
+                        <option value="Boleto">Boleto Bancário</option>
+                    </select>
+                </div>
+                <p class="payment-help-text">Escolha a forma de pagamento preferida para concluir o pedido.</p>
+            </div>
+            
+            <button id="confirmar-pedido-btn" class="primary-action" disabled>Confirmar Pedido</button>
+            <p id="checkout-message" class="feedback"></p>
+        </div>
+    </main>
+    <footer>© 2024 EcoStore · Sustentabilidade em cada escolha.</footer>
+    <script src="../scripts/header.js"></script>
+    <script src="../scripts/shipping.js"></script>
+    <script src="../scripts/checkout.js"></script>
+</body>
+</html>

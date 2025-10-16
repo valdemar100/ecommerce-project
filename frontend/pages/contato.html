@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - EcoStore</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <h1>EcoStore 📞</h1>
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="sobre.html">Sobre Nós</a>
+                <a href="contato.html" class="active">Contato</a>
+                <a href="login.html">Login</a>
+            </nav>
+        </div>
+        <p class="header-subtitle">Estamos aqui para ajudar! Entre em contato conosco.</p>
+    </header>
+
+    <main class="content">
+        <div class="page-container">
+            <div class="contact-hero">
+                <h1>Entre em Contato</h1>
+                <p>
+                    Tem alguma dúvida sobre nossos produtos? Precisa de ajuda com seu pedido? 
+                    Ou quer sugerir um novo produto sustentável? Estamos aqui para ajudar!
+                </p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-form-section">
+                    <div class="section-card">
+                        <h2>Envie uma Mensagem</h2>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="nome-contato">Nome Completo:</label>
+                                <input type="text" id="nome-contato" name="nome" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email-contato">Email:</label>
+                                <input type="email" id="email-contato" name="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="telefone-contato">Telefone (opcional):</label>
+                                <input type="tel" id="telefone-contato" name="telefone" placeholder="(11) 99999-9999">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="assunto-contato">Assunto:</label>
+                                <select id="assunto-contato" name="assunto" required>
+                                    <option value="">Selecione um assunto</option>
+                                    <option value="duvida-produto">Dúvida sobre produto</option>
+                                    <option value="pedido">Status do pedido</option>
+                                    <option value="troca-devolucao">Troca ou devolução</option>
+                                    <option value="sugestao">Sugestão de produto</option>
+                                    <option value="parceria">Parceria comercial</option>
+                                    <option value="outro">Outro</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="mensagem-contato">Mensagem:</label>
+                                <textarea id="mensagem-contato" name="mensagem" rows="6" required 
+                                    placeholder="Conte-nos como podemos ajudar você..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-submit">Enviar Mensagem</button>
+                            <p id="contact-message" class="feedback"></p>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="contact-info-section">
+                    <div class="section-card">
+                        <h2>Informações de Contato</h2>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <div class="method-icon">📧</div>
+                                <div class="method-info">
+                                    <h3>Email</h3>
+                                    <p>contato@ecostore.com.br</p>
+                                    <small>Resposta em até 24 horas</small>
+                                </div>
+                            </div>
+
+                            <div class="contact-method">
+                                <div class="method-icon">📱</div>
+                                <div class="method-info">
+                                    <h3>WhatsApp</h3>
+                                    <p>(11) 99999-9999</p>
+                                    <small>Segunda a Sexta, 9h às 18h</small>
+                                </div>
+                            </div>
+
+                            <div class="contact-method">
+                                <div class="method-icon">💬</div>
+                                <div class="method-info">
+                                    <h3>Chat Online</h3>
+                                    <p>Disponível no site</p>
+                                    <small>Segunda a Sexta, 9h às 18h</small>
+                                </div>
+                            </div>
+
+                            <div class="contact-method">
+                                <div class="method-icon">📞</div>
+                                <div class="method-info">
+                                    <h3>Telefone</h3>
+                                    <p>(11) 3333-4444</p>
+                                    <small>Segunda a Sexta, 9h às 17h</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section-card">
+                        <h2>Horário de Atendimento</h2>
+                        <div class="schedule-info">
+                            <div class="schedule-item">
+                                <span class="schedule-day">Segunda a Sexta:</span>
+                                <span class="schedule-time">9h às 18h</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span class="schedule-day">Sábado:</span>
+                                <span class="schedule-time">9h às 14h</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span class="schedule-day">Domingo:</span>
+                                <span class="schedule-time">Fechado</span>
+                            </div>
+                        </div>
+                        <p class="schedule-note">
+                            <small>
+                                💡 <strong>Dica:</strong> Para pedidos urgentes, use o WhatsApp! 
+                                Respondemos mais rapidamente por lá.
+                            </small>
+                        </p>
+                    </div>
+
+                    <div class="section-card">
+                        <h2>FAQ - Perguntas Frequentes</h2>
+                        <div class="faq-list">
+                            <div class="faq-item">
+                                <h4>Como posso rastrear meu pedido?</h4>
+                                <p>Você receberá um código de rastreamento por email assim que o pedido for enviado.</p>
+                            </div>
+                            
+                            <div class="faq-item">
+                                <h4>Vocês fazem entrega em todo o Brasil?</h4>
+                                <p>Sim! Entregamos em todo o território nacional com cálculo de frete personalizado.</p>
+                            </div>
+                            
+                            <div class="faq-item">
+                                <h4>Qual o prazo para troca ou devolução?</h4>
+                                <p>Você tem 7 dias corridos após o recebimento para solicitar troca ou devolução.</p>
+                            </div>
+                            
+                            <div class="faq-item">
+                                <h4>Todos os produtos são realmente sustentáveis?</h4>
+                                <p>Sim! Cada produto passa por rigorosa seleção para garantir sustentabilidade e qualidade.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="social-section">
+                <h2>Siga-nos nas Redes Sociais</h2>
+                <p>Fique por dentro das novidades, dicas de sustentabilidade e lançamentos!</p>
+                <div class="social-links">
+                    <a href="#" class="social-link instagram">
+                        <span class="social-icon">📷</span>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="#" class="social-link facebook">
+                        <span class="social-icon">👥</span>
+                        <span>Facebook</span>
+                    </a>
+                    <a href="#" class="social-link youtube">
+                        <span class="social-icon">📺</span>
+                        <span>YouTube</span>
+                    </a>
+                    <a href="#" class="social-link tiktok">
+                        <span class="social-icon">🎵</span>
+                        <span>TikTok</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        © 2024 EcoStore · Sustentabilidade em cada escolha.
+    </footer>
+
+    <script src="shipping.js"></script>
+    <script>
+        // Formatação do telefone
+        document.getElementById('telefone-contato').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            value = value.replace(/(\d{2})(\d{5})(\d{4})/, '($1) $2-$3');
+            e.target.value = value;
+        });
+
+        // Envio do formulário de contato
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const messageP = document.getElementById('contact-message');
+            
+            // Simular envio (aqui você integraria com seu backend)
+            messageP.textContent = 'Mensagem enviada com sucesso! Entraremos em contato em breve.';
+            messageP.className = 'success';
+            
+            // Limpar formulário
+            this.reset();
+            
+            // Scroll para a mensagem
+            messageP.scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+    <script src="../scripts/header.js"></script>
+</body>
+</html>

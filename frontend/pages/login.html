@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - EcoStore</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+    <header>
+        <h1>EcoStore</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre Nós</a>
+            <a href="contato.html">Contato</a>
+            <a href="login.html" class="active">Login</a>
+            <button onclick="window.location.href='registrar.html'">Criar Conta</button>
+        </nav>
+    </header>
+    <main class="content">
+        <div class="auth-card">
+            <h2>Entrar na sua Conta</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="senha">Senha:</label>
+                    <input type="password" id="senha" name="senha" required>
+                </div>
+                <button type="submit" class="btn-submit">Entrar</button>
+                <p id="error-message"></p>
+            </form>
+            <p style="text-align: center; margin-top: 20px; color: var(--text-secondary);">
+                Não tem uma conta? <a href="registrar.html" class="auth-link">Crie uma aqui!</a>
+            </p>
+        </div>
+    </main>
+    <footer>© 2024 EcoStore · Sustentabilidade em cada escolha.</footer>
+    <script src="../scripts/auth.js"></script>
+</body>
+</html>

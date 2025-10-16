@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Perfil - EcoStore</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+    <header>
+        <h1>EcoStore 🛒</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre Nós</a>
+            <a href="contato.html">Contato</a>
+            <a href="perfil.html" class="active">Meu Perfil</a>
+        </nav>
+    </header>
+    <main class="content">
+        <div class="container">
+            <h1>Meu Perfil</h1>
+            <p>Bem-vindo(a), <span id="user-name"></span>!</p>
+
+            <div class="form-container">
+                <h2>Meus Dados</h2>
+                <form id="user-data-form">
+                    <div class="form-group">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <button type="submit" class="btn-submit">Atualizar Dados</button>
+                    <p id="user-message" class="feedback"></p>
+                </form>
+            </div>
+
+            <div class="form-container">
+                <h2>Alterar Senha</h2>
+                <form id="password-form">
+                    <div class="form-group">
+                        <label for="senha-atual">Senha Atual:</label>
+                        <input type="password" id="senha-atual" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="nova-senha">Nova Senha:</label>
+                        <input type="password" id="nova-senha" required minlength="6">
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmar-senha">Confirmar Nova Senha:</label>
+                        <input type="password" id="confirmar-senha" required minlength="6">
+                    </div>
+                    <button type="submit" class="btn-submit">Alterar Senha</button>
+                    <p id="password-message" class="feedback"></p>
+                </form>
+            </div>
+
+            <div class="form-container">
+                <h2>Cadastrar Novo Endereço</h2>
+                <form id="address-form">
+                    <div class="form-group">
+                        <label for="rua">Rua:</label>
+                        <input type="text" id="rua" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="numero">Número:</label>
+                        <input type="text" id="numero">
+                    </div>
+                     <div class="form-group">
+                        <label for="complemento">Complemento:</label>
+                        <input type="text" id="complemento">
+                    </div>
+                    <div class="form-group">
+                        <label for="bairro">Bairro:</label>
+                        <input type="text" id="bairro" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cidade">Cidade:</label>
+                        <input type="text" id="cidade" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="estado">Estado:</label>
+                        <input type="text" id="estado" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cep">CEP:</label>
+                        <input type="text" id="cep" required>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Salvar Endereço</button>
+                    <p id="address-message" class="feedback"></p>
+                </form>
+            </div>
+            
+            <div id="addresses-list" class="section-card">
+                <h2>Meus Endereços</h2>
+                <div id="enderecos-container">
+                    <!-- Endereços serão carregados aqui -->
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        © 2024 EcoStore · Sustentabilidade em cada escolha.
+    </footer>
+    
+    <script src="../scripts/header.js"></script>
+    <script src="../scripts/perfil.js"></script>
+</body>
+</html>

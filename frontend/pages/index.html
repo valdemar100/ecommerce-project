@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Sustentável</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <h1>EcoStore 🛒</h1>
+            <nav>
+                <a href="index.html" class="active">Início</a>
+                <a href="sobre.html">Sobre Nós</a>
+                <a href="contato.html">Contato</a>
+                <a href="login.html">Login</a>
+            </nav>
+            <div class="carrinho-icone" id="carrinho-icone">
+                <span>Meu Carrinho (<span id="contagem-carrinho">0</span>)</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="content">
+        <div class="store-shell">
+            <h2>Nossos Produtos</h2>
+            <div id="lista-produtos" class="catalogo product-grid">
+                </div>
+        </div>
+    </main>
+
+    <!-- Modal do Carrinho -->
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <section class="modal-carrinho hidden" id="modal-carrinho">
+        <div class="modal-header">
+            <h3>Seu Carrinho</h3>
+            <button class="modal-close" id="modal-close">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div id="itens-carrinho">
+                <p>Seu carrinho está vazio.</p>
+            </div>
+            
+            <!-- Seção de Cálculo de Frete -->
+            <div id="shipping-section" class="shipping-section hidden">
+                <h4>Calcular Frete</h4>
+                <div class="shipping-form">
+                    <div class="form-group">
+                        <label for="cep-input">CEP de entrega:</label>
+                        <div class="cep-input-group">
+                            <input type="text" id="cep-input" placeholder="00000-000" maxlength="9">
+                            <button id="calculate-shipping-btn" class="btn-calculate-shipping">Calcular</button>
+                        </div>
+                    </div>
+                    <div id="shipping-result" class="shipping-result hidden">
+                        <div class="shipping-info">
+                            <span id="shipping-cost"></span>
+                            <span id="delivery-time"></span>
+                        </div>
+                        <div id="free-shipping-message" class="free-shipping hidden">
+                            🎉 Frete grátis para pedidos acima de R$ 150,00!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal-footer">
+            <div class="totals-summary">
+                <div class="subtotal-line">
+                    <span>Subtotal:</span>
+                    <span>R$ <span id="subtotal-carrinho">0.00</span></span>
+                </div>
+                <div class="shipping-line">
+                    <span>Frete:</span>
+                    <span id="shipping-total">R$ 0,00</span>
+                </div>
+                <div class="total-line">
+                    <span>Total:</span>
+                    <span>R$ <span id="total-carrinho">0.00</span></span>
+                </div>
+            </div>
+            <a href="checkout.html"><button class="add-carrinho-btn" style="width:100%;">Finalizar Compra</button></a>
+        </div>
+    </section>
+
+    <footer>© 2024 EcoStore · Sustentabilidade em cada escolha.</footer>
+
+    <script src="../scripts/header.js"></script>
+    <script src="../scripts/shipping.js"></script>
+    <script src="../scripts/script.js"></script>
+</body>
+</html>

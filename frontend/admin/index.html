@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Admin - EcoStore</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <h1>EcoStore Admin 🔐</h1>
+            <nav>
+                <a href="../pages/index.html">Voltar à Loja</a>
+                <button id="logout-btn" class="header-btn">Sair</button>
+            </nav>
+        </div>
+        <p class="header-subtitle">Painel de Administração</p>
+    </header>
+
+    <main class="content">
+        <div class="admin-container">
+            <h1>Painel Administrativo</h1>
+
+            <!-- Tabs de Navegação -->
+            <div class="admin-tabs">
+                <button class="tab-btn active" data-tab="pedidos">Pedidos</button>
+                <button class="tab-btn" data-tab="estoque">Estoque</button>
+                <button class="tab-btn" data-tab="estatisticas">Estatísticas</button>
+            </div>
+
+            <!-- Tab Pedidos -->
+            <div id="tab-pedidos" class="tab-content active">
+                <div class="section-card">
+                    <h2>Pedidos Realizados</h2>
+                    <div class="filters">
+                        <select id="filter-status" class="filter-select">
+                            <option value="">Todos os Status</option>
+                            <option value="Pendente">Pendente</option>
+                            <option value="Em Processamento">Em Processamento</option>
+                            <option value="Enviado">Enviado</option>
+                            <option value="Entregue">Entregue</option>
+                            <option value="Cancelado">Cancelado</option>
+                        </select>
+                    </div>
+                    <div id="pedidos-lista">
+                        <!-- Pedidos serão carregados aqui -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Estoque -->
+            <div id="tab-estoque" class="tab-content">
+                <div class="section-card">
+                    <h2>Gerenciar Estoque</h2>
+                    <div id="estoque-lista" class="estoque-grid">
+                        <!-- Produtos serão carregados aqui -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Estatísticas -->
+            <div id="tab-estatisticas" class="tab-content">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Total de Pedidos</h3>
+                        <p class="stat-number" id="total-pedidos">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Receita Total</h3>
+                        <p class="stat-number" id="receita-total">R$ 0,00</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Produtos em Estoque</h3>
+                        <p class="stat-number" id="produtos-estoque">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Produtos com Baixo Estoque</h3>
+                        <p class="stat-number" id="baixo-estoque">0</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>© 2024 EcoStore · Painel Administrativo</footer>
+
+    <script src="admin.js"></script>
+</body>
+</html>
